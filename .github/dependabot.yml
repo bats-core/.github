@@ -8,3 +8,9 @@ updates:
     schedule: { interval: weekly }
     cooldown: { default-days: 15 }
     groups: { github-actions: { patterns: ["*"] } }
+
+  - package-ecosystem: npm
+    directory: "/"
+    schedule: { interval: weekly }
+    cooldown: { default-days: 15 }
+    groups: { dev-dep: { dependency-type: development } }
